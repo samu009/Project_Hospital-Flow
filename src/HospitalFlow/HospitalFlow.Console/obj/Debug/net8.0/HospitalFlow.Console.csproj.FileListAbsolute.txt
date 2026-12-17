@@ -1,0 +1,5 @@
+C:\Users\samuele.iudica\Desktop\Project_Hospital-Flow\src\HospitalFlow\HospitalFlow.Console\obj\Debug\net8.0\HospitalFlow.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samuele.iudica\Desktop\Project_Hospital-Flow\src\HospitalFlow\HospitalFlow.Console\obj\Debug\net8.0\HospitalFlow.Console.AssemblyInfoInputs.cache
+C:\Users\samuele.iudica\Desktop\Project_Hospital-Flow\src\HospitalFlow\HospitalFlow.Console\obj\Debug\net8.0\HospitalFlow.Console.AssemblyInfo.cs
+C:\Users\samuele.iudica\Desktop\Project_Hospital-Flow\src\HospitalFlow\HospitalFlow.Console\obj\Debug\net8.0\HospitalFlow.Console.csproj.CoreCompileInputs.cache
+C:\Users\samuele.iudica\Desktop\Project_Hospital-Flow\src\HospitalFlow\HospitalFlow.Console\obj\Debug\net8.0\HospitalFlow.Console.sourcelink.json

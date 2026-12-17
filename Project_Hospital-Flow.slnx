@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/HospitalFlow/HospitalFlow.Console/HospitalFlow.Console.csproj" />
+  <Project Path="src/HospitalFlow/HospitalFlow.Domain/HospitalFlow.Domain.csproj" />
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
